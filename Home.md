@@ -1,0 +1,1 @@
+Docker container to run laravel inside bitbucket pipeline
