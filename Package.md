@@ -1,4 +1,7 @@
 List of packages included in container
 
-## Composer
-## Php
+# Composer
+Composer version 1
+
+# Php
+php version 7
